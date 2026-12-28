@@ -1,6 +1,6 @@
 # Luiz Eduardo Prado Veltroni
 
-**Software Engineer** · Frontend & Fullstack · TypeScript · Vue · React · Next.js · Node/NestJS
+**Desenvolvedor Full Stack** · React · Next.js · TypeScript · Node.js · NestJS · PostgreSQL
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/luiz-veltroni/)
 [![Portfólio](https://img.shields.io/badge/Portfólio-000000?style=flat-square)](https://luiz-eduardo-veltroni.vercel.app)
@@ -32,12 +32,10 @@ Web Performance.
 
 ## Stack
 
-**Frontend** — TypeScript · Vue 3 · React · Next.js · Design Systems · Storybook · Server-Driven UI · Acessibilidade · Web Performance
+**Back-end e dados:** Node.js, NestJS, APIs REST, PostgreSQL, Redis, OAuth2/OIDC, .NET/C# (manutenção)
 
-**Backend & BFF** — Node.js · NestJS · REST APIs · .NET/C#
+**Front-end:** React, Next.js, Vue 3, TypeScript, Tailwind CSS, Storybook
 
-**Qualidade** — Vitest · Jest · Cypress · Playwright · GitHub Actions
+**Testes e entrega:** Jest, Vitest, Playwright, Cypress, GitHub Actions, Docker, Kubernetes
 
-**Observabilidade** — Datadog · OpenTelemetry · Grafana
-
-**Auth** — OAuth2 · OIDC · Keycloak · JWT
+**Observabilidade:** Datadog, OpenTelemetry, Grafana
